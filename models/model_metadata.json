@@ -1,0 +1,29 @@
+{
+  "model_type": "Pipeline(DictVectorizer + GradientBoostingClassifier)",
+  "training_date": "2025-11-17T11:34:33.397116",
+  "metrics": {
+    "roc_auc": 0.9199754884451198,
+    "precision": 0.8568883610451307,
+    "recall": 0.883108935128519
+  },
+  "hyperparameters": {
+    "learning_rate": 0.05,
+    "max_depth": 3,
+    "min_samples_leaf": 4,
+    "min_samples_split": 5,
+    "n_estimators": 200,
+    "subsample": 0.6,
+    "random_state": 42
+  },
+  "preprocessing": {
+    "approach": "DictVectorizer",
+    "description": "Auto-detects numeric vs categorical features",
+    "numeric_features": "age, cgpa, academic_pressure, work_pressure, study_satisfaction, job_satisfaction, work_study_hours, financial_stress",
+    "categorical_features": "gender, city, profession, sleep_duration, dietary_habits, degree",
+    "binary_features": "suicidal_thoughts, family_mental_history",
+    "note": "No StandardScaler needed for tree-based models"
+  },
+  "random_state": 42,
+  "test_size": 0.2,
+  "column_standardization": "lowercase_with_underscores"
+}

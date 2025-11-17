@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+ENV/
+env/
+
+# Notebooks - not needed in container
+notebooks/
+*.ipynb
+.ipynb_checkpoints/
+
+# Dataset - not needed if model is pre-trained
+# Comment out if you need to train in container
+dataset/
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Documentation
+*.md
+!README.md
+
+# Testing
+test_*.py
+tests/
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Misc
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.env
+
+# UV
+.uv/
+
+# Spec files
+.specify/
+specs/
+.serena/
+.claude/
+CLAUDE.md
+criteria.md
+task.md
